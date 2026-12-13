@@ -6,6 +6,13 @@ https://user-images.githubusercontent.com/1613863/211680141-0bfa36f4-8bf2-43aa-8
 
 ## Installation
 
+Using `vim.pack` (Neovim 0.12+)
+
+```lua
+vim.pack.add { "https://github.com/hachy/cmdpalette.nvim" }
+require("cmdpalette").setup()
+```
+
 Using [lazy.nvim](https://github.com/folke/lazy.nvim)
 
 ```lua
